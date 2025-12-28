@@ -13,3 +13,22 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+/*.launch
+/deployment/
+/packages/
+/releases/
+/.mendix-cache/
+/.classpath
+/.project
+/interactiveagentpoc.mpr.bak
+/interactiveagentpoc.mpr.lock
+/modeler-merge-marker
+/project-settings.user.json
+/javasource/*/proxies/
+/javasource/system/
+/**/node_modules/
+!/javascriptsource/**/node_modules/
+/nativemobile/builds/
+/vendorlib/temp/
+/.svn/
+/mprcontents/mprjournal*

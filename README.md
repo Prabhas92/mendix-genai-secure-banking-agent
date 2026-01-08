@@ -98,7 +98,7 @@ This POC replaces manual handling with a **GenAI-powered conversational agent**,
 
 ## 🎥 Demo & Media
 
-- 🎬 YouTube Demo: *Coming soon*
+- 🎬 YouTube Demo: https://youtu.be/DZfiKYvuQEs
 - 🔗 LinkedIn Short Demo: *Coming soon*
 
 ---
